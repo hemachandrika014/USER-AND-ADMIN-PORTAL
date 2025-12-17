@@ -1,0 +1,121 @@
+{
+  "heroes": [
+    {
+      "id": "2",
+      "name": "Iron Man",
+      "universe": "Marvel",
+      "powers": [
+        "Powered armor suit",
+        "Flight",
+        "Energy weapons"
+      ],
+      "firstAppearance": 1963,
+      "team": "Avengers",
+      "imageUrl": "https://www.shutterstock.com/image-vector/ironman-art-design-vector-logo-600w-2276342089.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Thor",
+      "universe": "Marvel",
+      "powers": [
+        "God strength",
+        "Lightning control",
+        "Flight (via Mjolnir)"
+      ],
+      "firstAppearance": 1962,
+      "team": "Avengers",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7-NFsaQaZoZ8GObbN7KaGEqIkAlJTEZWUrQ&s"
+    },
+    {
+      "id": "4",
+      "name": "Spider-Man",
+      "universe": "Marvel",
+      "powers": [
+        "Wall-crawling",
+        "Spider-sense",
+        "Agility"
+      ],
+      "firstAppearance": 1962,
+      "team": "Avengers",
+      "imageUrl": "https://wallpapers.com/images/featured/spiderman-p4ashmgeamn2mvkn.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Hulk",
+      "universe": "Marvel",
+      "powers": [
+        "Super strength",
+        "Regeneration",
+        "Rage-based power"
+      ],
+      "firstAppearance": 1962,
+      "team": "Avengers",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1ztlx3iSGqNH96ii2i_CE4H0vz9OCJM8Wag&s"
+    },
+    {
+      "id": "6",
+      "name": "Batman",
+      "universe": "DC",
+      "powers": [
+        "Martial arts",
+        "Stealth",
+        "High intelligence"
+      ],
+      "firstAppearance": 1939,
+      "team": "Justice League",
+      "imageUrl": "https://img10.hotstar.com/image/upload/f_auto,q_auto/sources/r1/cms/prod/5313/1734078555313-i"
+    },
+    {
+      "id": "7",
+      "name": "Superman",
+      "universe": "DC",
+      "powers": [
+        "Flight",
+        "Super strength",
+        "Heat vision"
+      ],
+      "firstAppearance": 1938,
+      "team": "Justice League",
+      "imageUrl": "https://wallpapercave.com/wp/wp7809867.jpg"
+    },
+    {
+      "id": "8",
+      "name": "Wonder Woman",
+      "universe": "DC",
+      "powers": [
+        "Super strength",
+        "Combat mastery",
+        "Lasso of Truth"
+      ],
+      "firstAppearance": 1941,
+      "team": "Justice League",
+      "imageUrl": "https://media.newyorker.com/photos/593581e785bd115baccba6d2/master/pass/Lane-Ten-Things-about-Wonder-Woman.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Flash",
+      "universe": "DC",
+      "powers": [
+        "Super speed",
+        "Time travel",
+        "Speed force"
+      ],
+      "firstAppearance": 1940,
+      "team": "Justice League",
+      "imageUrl": "https://resizing.flixster.com/Xh900nCMMSK7WMhD_DVfWkbRwlA=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11904956_b_v8_aa.jpg"
+    },
+    {
+      "id": "10",
+      "name": "Aquaman",
+      "universe": "DC",
+      "powers": [
+        "Water control",
+        "Telepathy (marine animals)",
+        "Super strength"
+      ],
+      "firstAppearance": 1941,
+      "team": "Justice League",
+      "imageUrl": "https://media.vanityfair.com/photos/5c0fd119e77663492fbfd672/master/w_2560%2Cc_limit/Aquaman-Review-Lawson.jpg"
+    }
+  ]
+}

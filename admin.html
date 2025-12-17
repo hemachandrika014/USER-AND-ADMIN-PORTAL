@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADMIN PORTAL </title>
+<style>
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Page background */
+body {
+    min-height: 100vh;
+    background: #f4f6f8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Input section (auto-centered) */
+input {
+    width: 320px;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Save button */
+button {
+    width: 320px;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+/* Data container */
+#main {
+    width: 100%;
+    max-width: 900px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+/* Individual card */
+#main > div {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* Card text */
+#main h3 {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+/* Card buttons */
+#main button {
+    width: 100px;
+    margin: 5px;
+    padding: 8px;
+    font-size: 14px;
+}
+
+/* Delete button */
+.btn-1 {
+    background: #dc2626;
+}
+
+.btn-1:hover {
+    background: #991b1b;
+}
+
+/* Edit button */
+.btn-2 {
+    background: #16a34a;
+}
+
+.btn-2:hover {
+    background: #166534;
+}
+
+
+
+</style>
+</head>
+<body>
+    
+<input type="text" id="name" placeholder="Enter Name"><br><br>
+<input type="text" id="universe" placeholder="Enter Universe"><br><br>
+<input type="text" id="team" placeholder="Enter Team"><br><br>
+<input type="text" id="image" placeholder="Enter Image Link"><br><br>
+
+<button onclick="saveData()">Save Data</button>
+
+<div id="main"></div>
+
+    <script src="./admin.js"></script>
+</body>
+</html>
